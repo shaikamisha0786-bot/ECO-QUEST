@@ -1,0 +1,247 @@
+{
+    "sita": {
+        "password": "1234",
+        "points": 30,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Where do we put waste paper?",
+            "What animal lives in the sea?",
+            "Which of these is a plant?"
+        ],
+        "correct_quiz_answers": 3,
+        "role": "student"
+    },
+    "gita": {
+        "password": "012",
+        "points": 50,
+        "level": "Level 3",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "What is the term for a species that is at risk of extinction?",
+            "What is the main cause of the greenhouse effect?"
+        ],
+        "correct_quiz_answers": 5,
+        "role": "student"
+    },
+    "amreen": {
+        "password": "123",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    },
+    "pushpa": {
+        "password": "123",
+        "points": 10,
+        "level": "Level 2",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "What is the process of turning old materials into new ones?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "abhi": {
+        "password": "123",
+        "points": 10,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Which of these is a plant?",
+            "Why is it important to turn off the lights?",
+            "What do plants need to grow?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "ram": {
+        "password": "123",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    },
+    "ramm": {
+        "password": "1234",
+        "points": 30,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Tree Hugger"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Where do we put waste paper?",
+            "What animal lives in the sea?",
+            "Which of these is a plant?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "chandu": {
+        "password": "123",
+        "points": 30,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Tree Hugger"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Where do we put waste paper?",
+            "Why is it important to turn off the lights?",
+            "Which of these is a plant?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "sohel": {
+        "password": "123",
+        "points": 150,
+        "level": "Level 2",
+        "unlocked_achievements": [
+            "Point Collector",
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Waste Warrior"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Which gas do plants absorb from the air?"
+        ],
+        "correct_quiz_answers": 10,
+        "role": "student"
+    },
+    "ainu": {
+        "password": "1221",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    },
+    "ali": {
+        "password": "a123",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    },
+    "alex": {
+        "password": "123",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    },
+    "alexx": {
+        "password": "123",
+        "points": 40,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Tree Hugger"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Where do we put waste paper?",
+            "What animal lives in the sea?",
+            "Why is it important to turn off the lights?",
+            "Which of these is a plant?"
+        ],
+        "correct_quiz_answers": 2,
+        "role": "student"
+    },
+    "adam": {
+        "password": "123",
+        "points": 30,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Tree Hugger"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "Which of these is a plant?",
+            "Why is it important to turn off the lights?",
+            "What do plants need to grow?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "adamm": {
+        "password": "123",
+        "points": 30,
+        "level": "Level 1",
+        "unlocked_achievements": [
+            "Eco-Cadet"
+        ],
+        "completed_challenges": [
+            "Tree Hugger"
+        ],
+        "minigame_completions": [],
+        "quiz_questions_asked": [
+            "What animal lives in the sea?",
+            "Why is it important to turn off the lights?",
+            "What do plants need to grow?"
+        ],
+        "correct_quiz_answers": 1,
+        "role": "student"
+    },
+    "munnni": {
+        "password": "123",
+        "points": 0,
+        "level": "Level 1",
+        "unlocked_achievements": [],
+        "completed_challenges": [],
+        "minigame_completions": [],
+        "quiz_questions_asked": [],
+        "correct_quiz_answers": 0,
+        "role": "student"
+    }
+}
